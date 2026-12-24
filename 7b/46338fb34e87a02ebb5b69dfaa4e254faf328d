@@ -1,0 +1,23 @@
+CHANGELOG.md
+  s_db3d5f6e869f4d::t_740a5a32dca8a3 7-10
+datasketches/src/kll/sorted_view.rs
+  s_db3d5f6e869f4d::t_ec9e970358888d 87-100
+tests-integration/tests/kll_test/query.rs
+  s_db3d5f6e869f4d::t_e353981d7e09b0 126-129,281-284,298,375-380
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7b46338fb34e87a02ebb5b69dfaa4e254faf328d",
+  "prompts": {},
+  "sessions": {
+    "s_db3d5f6e869f4d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a2e4-ecbf-73e3-b74b-7588d4ec6fed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
