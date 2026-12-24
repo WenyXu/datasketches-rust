@@ -1,0 +1,21 @@
+CHANGELOG.md
+  s_17057bba187655::t_2c4b3a3c0834d5 7-10
+datasketches/src/kll/sketch.rs
+  s_17057bba187655::t_865983a3790a7a 938,940,942-943,948-950,953-960
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e657e1391a326d5e78489847d32f94ca080691a0",
+  "prompts": {},
+  "sessions": {
+    "s_17057bba187655": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c56d-fbcd-75c2-86d2-c4b3f17c03dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "WenyXu <wenymedia@gmail.com>"
+    }
+  }
+}
