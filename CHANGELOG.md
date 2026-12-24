@@ -4,6 +4,10 @@ All significant changes to this project will be documented in this file.
 
 ## Unreleased
 
+### New features
+
+* Add `kll::SortedView::iter` to read items in sorted order with their individual integer weights.
+
 ### Performance improvements
 
 * Speed up large weighted updates to populated KLL sketches and reduce temporary allocations.
